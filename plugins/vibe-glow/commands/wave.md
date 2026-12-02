@@ -1,5 +1,5 @@
 ---
-description: Stage 2 — one findings-driven fix batch: branch, fix, review, re-capture, re-review
+description: "Stage 2 — one findings-driven fix batch: branch, fix, review, re-capture, re-review"
 ---
 
 Stage 2 of a vibe-glow campaign, one wave per invocation. Preconditions:

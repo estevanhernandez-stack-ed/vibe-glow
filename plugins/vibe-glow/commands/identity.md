@@ -1,5 +1,5 @@
 ---
-description: Stage 0 — the app's measuring stick: invent a design language, or extract conventions for a scoped fix
+description: "Stage 0 — the app's measuring stick: invent a design language, or extract conventions for a scoped fix"
 ---
 
 Stage 0 of a vibe-glow campaign. Output: a committed measuring-stick doc
