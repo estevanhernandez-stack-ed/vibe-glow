@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.1 — 2026-12-15
+
+Packaging release. No change to how a campaign runs.
+
+Fixed: the `identity` and `wave` command descriptions held an unquoted
+colon. Claude Code reads them, but a strict YAML parser rejects the file,
+and the Claude plugin directory uses one. Both are now quoted.
+
+Added: a README inside the plugin folder (commands, folder layout, what
+the plugin stores and where), the listing icon at
+`.claude-plugin/icon.png`, the family mark under `assets/brand/`, and the
+MIT LICENSE file that plugin.json already declared.
+
+CI: `scripts/check-plugin.js` checks the frontmatter of every Markdown
+file in the plugin folder on each push and pull request, and a tag push
+cuts the GitHub release.
+
 ## 0.2.0 — 2026-08-04
 
 Concierge entry (one call, consent-gated chaining). Scoped campaigns
