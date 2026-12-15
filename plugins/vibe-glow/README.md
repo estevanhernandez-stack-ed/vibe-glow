@@ -6,6 +6,8 @@ Vibe Glow is a Claude Code plugin that runs a repeatable, gated UI beautificatio
 
 Start with `/vibe-glow:vibe-glow`. It asks whether you want a full glow-up or a focused fix, then runs each stage after you say yes. Consent is per stage: one yes runs one stage, and nothing advances on its own.
 
+One yes can cover a lot. An audit of about 20 surfaces runs 10 to 14 Opus agents, and it quotes its size before it starts. A wave opens a pull request and merges it after review, the way your repo merges. An app-wide reveal runs your repo's own release flow to the end.
+
 ## Commands
 
 | Command | What it does |
@@ -13,8 +15,8 @@ Start with `/vibe-glow:vibe-glow`. It asks whether you want a full glow-up or a 
 | `/vibe-glow:vibe-glow` | The concierge. One call starts or resumes a campaign, with no stage names to learn |
 | `/vibe-glow:identity` | Stage 0. Invents a design language, or extracts conventions for a scoped fix |
 | `/vibe-glow:audit` | Stage 1. Five review lenses plus a skeptic pass produce a verified findings register |
-| `/vibe-glow:wave` | Stage 2. Runs one fix batch: branch, fix, review, re-capture, re-review |
-| `/vibe-glow:reveal` | Stage 3. The flagship release app-wide, or a goal-check close-out when scoped |
+| `/vibe-glow:wave` | Stage 2. Runs one fix batch: branch, fix, pull request, review, merge, re-capture, re-review |
+| `/vibe-glow:reveal` | Stage 3. The flagship look and a release app-wide, or a goal-check close-out when scoped |
 | `/vibe-glow:status` | Read-only report of stage, scope, findings tallies, and next move |
 
 ## What is in this folder
@@ -28,7 +30,7 @@ Start with `/vibe-glow:vibe-glow`. It asks whether you want a full glow-up or a 
 ## What it stores, and where
 
 - `.vibe-glow/state.json` at your repo root: the campaign pointer. It is committed, so a campaign resumes across sessions and machines.
-- A measuring-stick doc (design language or conventions brief) and a findings register, both committed.
+- A measuring-stick doc (design language or conventions brief), a findings register, and a capture checklist if your repo has none. All are committed.
 - Screenshots in an evidence folder, default `docs/ui-evidence`. The identity stage adds a gitignore entry for it if one is missing, so evidence stays out of git.
 
 `capture.ps1` writes its PNGs, and optional `.uia.txt` dumps, to the output folder you pass with `-OutDir`.
